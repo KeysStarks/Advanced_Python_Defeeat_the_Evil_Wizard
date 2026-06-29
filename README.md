@@ -2,6 +2,10 @@
 
 ## Description
 
+## Demo
+
+![Gameplay Demo](assets/demo.gif)
+
 A turn-based RPG battle game built in Python using Object-Oriented Programming (OOP).
 Choose your hero and defeat the Evil Wizard before he destroys you!
 
